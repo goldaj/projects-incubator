@@ -5,7 +5,7 @@
 ## État actuel confirmé — 31 octobre 2026
 
 - Le catalogue compte **16 fiches actives** : IA et multimédia (5), recherche et innovation (1), outils logiciels et productivité (1), infrastructure et médias (1), communautés et échanges (1), finance et crypto (3), jeux (3), créatif et écriture (1). Ce total provient du relevé des fichiers de la branche principale, pas des décomptes historiques ci-dessous.
-- Trois idées explicitement retenues ont été ajoutées : [RETRO-LAB](../recherche-et-innovation/retro-lab.md), [AUTOPLAY](../ia-et-multimedia/autoplay-qa-agent.md) et [FUTURE LEDGER](../outils-et-productivite/future-ledger.md). Aucun dépôt autonome ni expérimentation n'est créé par cette opération.
+- Trois idées explicitement retenues ont été ajoutées : [RETRO-LAB](https://github.com/goldaj/projects-incubator/blob/2f6050935e481103d1b198e85ca4a48e12cd24d9/recherche-et-innovation/retro-lab.md), [AUTOPLAY](../ia-et-multimedia/autoplay-qa-agent.md) et [FUTURE LEDGER](../outils-et-productivite/future-ledger.md). Aucun dépôt autonome ni expérimentation n'est créé par cette opération.
 - Les passages antérieurs qui citent 14 idées décrivent des étapes historiques ; ils ne doivent pas écraser les index actuels.
 
 ## État historique — revue du 26 octobre 2026
@@ -225,7 +225,7 @@ Cette décision de classement **prime sur la liste historique des chemins d'orig
 **Assistant (résumé du travail documentaire, non verbatim) :**
 - Lecture de la source privée Notepad N-0003 / B-0011, sans dupliquer le verbatim de la note dans le dépôt public.
 - Confirmation qu'aucune fiche active équivalente n'était déjà indexée sur la branche main de projects-incubator.
-- Ajout de [Prompt Engineering Lab](../recherche-et-innovation/prompt-engineering-experimental.md) et de [son état de l'art préliminaire](../recherche-et-innovation/etat-art-prompt-engineering-2026-10-31.md).
+- Ajout de [Prompt Engineering Lab](merge-archive/recherche-et-innovation-2026-12-26/prompt-engineering-experimental.md) et de [son état de l'art préliminaire](merge-archive/recherche-et-innovation-2026-12-26/etat-art-prompt-engineering-2026-10-31.md).
 - Ciblage explicite GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra, généralisation, puis transfert vers Jade une fois son moteur d'inférence propre disponible.
 - Revue documentaire des techniques et limites : taxonomies, chain-of-thought, long contexte, APE, OPRO, DSPy, GEPA, guidance OpenAI GPT-6, evals, coût et protocole scientifique ; références externes et hypothèses vérifiables.
 - Actualisation des deux index de l'incubateur (17 idées, dont 2 programmes de recherche).
@@ -305,3 +305,10 @@ Cette décision de classement **prime sur la liste historique des chemins d'orig
 - Création de la fiche [One Minute Empire](../jeux/one-minute-empire.md) dans la catégorie jeux et mise à jour des index (19 idées, dont 4 jeux).
 - Distinction explicite avec « Idle: Don't Play », fondé sur la récompense de l'absence : ici, le joueur construit une civilisation par décisions quotidiennes rares.
 - **Pas de développement engagé** : la fiche reste à l'incubateur jusqu'au véritable démarrage d'un projet autonome.
+
+## 2026-12-26 — Cadrage documentaire et sortie d’une fiche
+
+Synthèse partielle par rôle, sans heure individuelle disponible, limitée aux décisions publiques de ce projet.
+
+- **Utilisateur** (résumé non verbatim) — Vérifier l’existant, traiter les vagues suivantes et fusionner les travaux validés avec une passation.
+- **Assistant** (résumé non verbatim) — Le [laboratoire de prompts](https://github.com/goldaj/prompt-engineering-lab/tree/dc3d44b2792c2b5b5ea1590742328a0d4b8ed7c5) possède deux protocoles et un évaluateur versionnés. Le classement du 1er novembre était daté. Retrait de la fiche de la navigation active, conservation de l’index de catégorie et des deux sources historiques à l’identique dans l’archive. Mise à jour des destinations de liens, dont l’ancien lien RETRO-LAB, sans réécriture des échanges. [Repères et contrôles](../PROJECT_TOOLKIT.md) pour les 18 idées restantes, réparties en sept catégories. Aucune nouvelle idée lancée.

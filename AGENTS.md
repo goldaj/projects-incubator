@@ -27,3 +27,5 @@ Appliquer aussi [la convention de continuité ChatGPT/Codex](docs/GITHUB_CODEX_C
 ## Socle commun des agents
 
 Lorsque le référentiel privé du propriétaire est accessible via un accès autorisé ou une installation locale, charger ses instructions et les skills pertinents à une révision approuvée. Les règles locales, autorisations, branches et validations restent prioritaires. Signaler les accès manquants et ne pas publier de contenu privé. Cette intégration ne constitue pas une autorisation de déploiement, d'opération financière ou d'expérimentation.
+
+Consulter les [repères documentaires](PROJECT_TOOLKIT.md) et le [journal du projet](docs/CHATGPT_PROJECT_HISTORY.md). Conserver le registre sans dépendance de code ni accès privé obligatoire.
