@@ -37,3 +37,7 @@ Index public : ne publier ni secrets, ni clés API, ni accès, ni données perso
 ## Pour Codex et les contributeurs
 
 Lire [AGENTS.md](AGENTS.md) et [le journal de contexte](docs/CHATGPT_PROJECT_HISTORY.md). Les anciennes fiches restent accessibles via l'historique Git, mais **aucun fichier actif de l'index ne doit recenser un projet déjà démarré comme idée à lancer**. Les fiches actuelles explicitent l'origine de l'idée, les cas d'usage, les frontières avec les projets actifs et les inconnues : **les hypothèses ne valent pas confirmation du besoin**.
+
+## Licence
+
+Les textes, fiches de projet et exemples originaux de goldaj sont sous [licence MIT](LICENSE). Les œuvres et ressources de tiers citées dans ces fiches conservent leurs propres conditions.

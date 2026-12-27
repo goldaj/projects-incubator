@@ -312,3 +312,12 @@ Synthèse partielle par rôle, sans heure individuelle disponible, limitée aux 
 
 - **Utilisateur** (résumé non verbatim) — Vérifier l’existant, traiter les vagues suivantes et fusionner les travaux validés avec une passation.
 - **Assistant** (résumé non verbatim) — Le [laboratoire de prompts](https://github.com/goldaj/prompt-engineering-lab/tree/dc3d44b2792c2b5b5ea1590742328a0d4b8ed7c5) possède deux protocoles et un évaluateur versionnés. Le classement du 1er novembre était daté. Retrait de la fiche de la navigation active, conservation de l’index de catégorie et des deux sources historiques à l’identique dans l’archive. Mise à jour des destinations de liens, dont l’ancien lien RETRO-LAB, sans réécriture des échanges. [Repères et contrôles](../PROJECT_TOOLKIT.md) pour les 18 idées restantes, réparties en sept catégories. Aucune nouvelle idée lancée.
+
+## 27 décembre 2026 · Licence du projet
+
+Résumé des échanges disponibles sur la licence de ce dépôt. Heures individuelles indisponibles. Les informations privées et les échanges hors sujet sont exclus.
+
+- **Utilisateur** — Demande une licence très permissive pour partager ses créations et évoque MIT.
+- **Assistant** — Compare MIT et 0BSD et précise la différence sur la conservation des mentions.
+- **Utilisateur** — Retient MIT avec conservation du copyright et de la licence.
+- **Assistant** — Ajoute la licence et précise dans le README la portée de l’autorisation et les droits des tiers.
